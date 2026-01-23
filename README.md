@@ -23,5 +23,5 @@ Le système utilise des technologies avancées comme **OpenCV** pour le traiteme
 - **Vision par ordinateur** : OpenCV
 - **Reconnaissance de plaques** : OpenALPR
 - **Base de données** : MySQL 
-- **Interface web** : Flask
+- **Interface web** : Django
 - **Capteurs et caméras** : Pour la capture des images des véhicules.
